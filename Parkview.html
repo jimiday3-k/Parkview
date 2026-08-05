@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Parkview Family Restaurant & Inn</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0F2942',
+              dark: '#0B1E31',
+              light: '#183857',
+            },
+            amber: {
+              DEFAULT: '#E5A23D',
+              hover: '#D4922D',
+              light: '#FDEFD9',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-sans text-slate-800 bg-white antialiased">
+
+  <!-- TOP BAR -->
+  <div class="bg-navy-dark text-slate-300 text-xs py-2 px-4 border-b border-navy-light/40">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-phone text-amber"></i>
+        <a href="tel:9024472258" class="hover:text-white font-medium">(902) 447-2258</a>
+      </div>
+      <div class="flex items-center gap-2 text-center sm:text-right">
+        <i class="fa-solid fa-location-dot text-amber"></i>
+        <span>4670 Main St, Oxford, NS — Exit 6 off Trans-Canada Hwy (Route 104)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER / NAV -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <img src="http://the-parkview.com/images/LogoText.jpeg" alt="The Parkview Logo" class="h-10 w-auto object-contain rounded-md">
+        <div>
+          <span class="block font-serif text-xl font-bold text-navy leading-none">The Parkview</span>
+          <span class="text-xs text-slate-500 font-medium">Family Restaurant & Inn</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#" class="hover:text-navy transition">Home</a>
+        <a href="#menu" class="hover:text-navy transition">Restaurant & Menu</a>
+        <a href="#rooms" class="hover:text-navy transition">Inn & Rooms</a>
+        <a href="#reviews" class="hover:text-navy transition">Reviews</a>
+        <a href="#location" class="hover:text-navy transition">Location & Hours</a>
+      </nav>
+
+      <a href="tel:9024472258" class="bg-amber hover:bg-amber-hover text-navy font-semibold px-4 py-2 rounded-lg text-sm flex items-center gap-2 shadow-sm transition">
+        <i class="fa-solid fa-phone"></i>
+        <span>Call to Book / Order</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="bg-navy text-white py-12 md:py-20 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="inline-block bg-slate-800/80 text-amber text-xs font-bold tracking-wider uppercase px-3 py-1 rounded-full border border-amber/30 mb-6">
+          OXFORD, NS — BLUEBERRY CAPITAL OF CANADA
+        </span>
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-6">
+          Comfort, Local Flavors & Maritime Hospitality in Oxford, NS
+        </h1>
+        <p class="text-slate-300 text-base sm:text-lg mb-8 leading-relaxed">
+          Family-owned since 2013. Serving fresh daily specials, local seafood, and comfortable motel rooms right off Exit 6.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mb-10">
+          <a href="#menu" class="bg-amber hover:bg-amber-hover text-navy font-bold px-6 py-3 rounded-lg flex items-center gap-2 shadow-md transition">
+            <i class="fa-solid fa-utensils"></i> Explore Menu
+          </a>
+          <a href="#rooms" class="border border-slate-600 hover:border-slate-400 text-white font-semibold px-6 py-3 rounded-lg flex items-center gap-2 transition">
+            <i class="fa-solid fa-bed"></i> View Rooms
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-slate-700/60 text-xs text-slate-300">
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-shield-check text-amber"></i>
+            <span>Inspected & Approved by Province of NS</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-paw text-amber"></i>
+            <span>Pet-Friendly Motel</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-wifi text-amber"></i>
+            <span>Free Wi-Fi & Parking</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Image Card -->
+      <div class="relative">
+        <div class="rounded-2xl overflow-hidden shadow-2xl border border-slate-700">
+          <img src="http://the-parkview.com/photos/sign.jpg" alt="Parkview Family Restaurant & Motel Sign" class="w-full h-[380px] object-cover">
+        </div>
+        <div class="absolute -bottom-4 -left-4 bg-amber text-navy font-bold p-4 rounded-xl shadow-lg border-2 border-navy text-center">
+          <span class="block text-xl leading-none">Est. 2013</span>
+          <span class="text-[10px] tracking-wider uppercase font-extrabold">FAMILY OWNED</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESTAURANT & MENU SECTION -->
+  <section id="menu" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber">RESTAURANT & MENU</span>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy mt-2">
+          A Taste of Home — Fresh Daily Seafood & Comfort Food
+        </h2>
+      </div>
+
+      <!-- Food Photos -->
+      <div class="grid sm:grid-cols-2 gap-6 mb-12">
+        <div class="rounded-2xl overflow-hidden shadow-md">
+          <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm07fLhTMQ6FJwOlsOvA5sv1wvIRGb0VTW832x2lb5EBz-pZ-vCWgNR8j86TTecb3B-QYCSVdcfJUD__89U60wb8Foqm5mqrSrpTkin77EFVYj7BFUqceW2jl6D7Bj6Pqk6BJpC=s1360-w1360-h1020-rw" alt="Parkview Special Dish 1" class="w-full h-72 object-cover hover:scale-105 transition duration-300">
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-md">
+          <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlC8sE7RE5rGjh2LEkGFvCcYVBLNLvgqwAvcKiRGm1-AcIBqr6XcEGKX7vKzwPFVpnjNt_OrtVOK5pnS3iwykq2icH968ll4u_LTKGcau7O5EM_s2VtzKkAwfwFPoHnkm_aTgAt=s1360-w1360-h1020-rw" alt="Parkview Special Dish 2" class="w-full h-72 object-cover hover:scale-105 transition duration-300">
+        </div>
+      </div>
+
+      <!-- Menu Categories -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <!-- Seafood -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6">
+          <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-navy text-xl mb-4">
+            <i class="fa-solid fa-fish"></i>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-navy mb-3">Seafood Classics</h3>
+          <ul class="space-y-2 text-sm text-slate-600">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Digby Scallops</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Five Island Whole Clams</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Battered Haddock Fish & Chips</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Fishermen's Combo</li>
+          </ul>
+        </div>
+
+        <!-- Homestyle -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6">
+          <div class="w-12 h-12 bg-amber-light rounded-xl flex items-center justify-center text-amber-hover text-xl mb-4">
+            <i class="fa-solid fa-drumstick-bite"></i>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-navy mb-3">Homestyle Classics</h3>
+          <ul class="space-y-2 text-sm text-slate-600">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Roast Turkey Dinner</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Hot Roast Beef</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Liver & Onions</li>
+          </ul>
+        </div>
+
+        <!-- Burgers -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6">
+          <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center text-red-600 text-xl mb-4">
+            <i class="fa-solid fa-burger"></i>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-navy mb-3">Burgers & Platters</h3>
+          <ul class="space-y-2 text-sm text-slate-600">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Double Bacon Cheeseburger</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Super Burger</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Poutine</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Club Sandwiches</li>
+          </ul>
+        </div>
+
+        <!-- Kids -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6">
+          <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center text-green-600 text-xl mb-4">
+            <i class="fa-solid fa-child"></i>
+          </div>
+          <h3 class="font-serif font-bold text-lg text-navy mb-3">Kids Menu</h3>
+          <ul class="space-y-2 text-sm text-slate-600">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Kid-friendly platters</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-amber rounded-full"></span> Saturday Kids Eat Free promotion</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Menu PDF Download Button -->
+      <div class="text-center">
+        <a href="tpv-restaurant-menu-2023.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-navy hover:bg-navy-dark text-white font-semibold px-8 py-4 rounded-xl shadow-lg transition">
+          <i class="fa-solid fa-file-pdf text-amber text-xl"></i>
+          <span>Download / View Full Menu PDF</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INN & ROOMS SECTION (CAROUSEL) -->
+  <section id="rooms" class="py-16 md:py-24 bg-navy text-white">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber">INN & ROOMS</span>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold mt-2">Clean, Quiet & Comfortable Lodging</h2>
+      </div>
+
+      <!-- Carousel Container -->
+      <div class="bg-white text-slate-800 rounded-3xl overflow-hidden shadow-2xl relative">
+        <div class="relative">
+          <!-- Room Badge -->
+          <span class="absolute top-4 left-4 z-10 bg-amber text-navy text-xs font-bold px-3 py-1 rounded-full shadow">
+            Motel Room
+          </span>
+
+          <!-- Slide Counter Badge -->
+          <span id="slide-counter" class="absolute bottom-4 right-4 z-10 bg-slate-900/70 backdrop-blur-md text-white text-xs font-semibold px-3 py-1 rounded-full">
+            1 / 4
+          </span>
+
+          <!-- Image -->
+          <img id="carousel-img" src="http://the-parkview.com/photos/doublebeds.jpg" alt="Double Beds Room" class="w-full h-[380px] object-cover transition-all duration-300">
+
+          <!-- Left Arrow -->
+          <button onclick="prevSlide()" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-navy w-10 h-10 rounded-full flex items-center justify-center shadow-lg transition">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <!-- Right Arrow -->
+          <button onclick="nextSlide()" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-navy w-10 h-10 rounded-full flex items-center justify-center shadow-lg transition">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <!-- Slide Caption -->
+        <div class="p-6 border-t border-slate-100">
+          <h3 id="carousel-title" class="font-serif text-xl font-bold text-navy mb-1">Double Beds Room</h3>
+          <p id="carousel-desc" class="text-slate-600 text-sm">Two double beds with crisp white linens, ideal for families or traveling crews.</p>
+        </div>
+      </div>
+
+      <!-- Carousel Dots -->
+      <div class="flex justify-center gap-2 mt-6" id="dots-container">
+        <button onclick="goToSlide(0)" class="w-3 h-3 rounded-full bg-amber transition"></button>
+        <button onclick="goToSlide(1)" class="w-3 h-3 rounded-full bg-slate-600 transition"></button>
+        <button onclick="goToSlide(2)" class="w-3 h-3 rounded-full bg-slate-600 transition"></button>
+        <button onclick="goToSlide(3)" class="w-3 h-3 rounded-full bg-slate-600 transition"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS SECTION -->
+  <section id="reviews" class="py-16 md:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber">REVIEWS</span>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy mt-2">Loved by Travelers & Locals Alike</h2>
+        <p class="text-slate-500 text-sm mt-2">Real 5-star feedback from Google and TripAdvisor guests.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Review 1 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm relative">
+          <div class="flex text-amber text-sm gap-1 mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-slate-700 text-sm leading-relaxed mb-6">
+            "Got caught in a snowstorm on the way from Halifax. The owner came at 1:00 a.m. and opened the motel for us. Slept as well as I ever did. Thank you very much."
+          </p>
+          <div class="flex items-center gap-3 border-t border-slate-100 pt-4">
+            <div class="w-8 h-8 rounded-full bg-blue-100 text-navy font-bold text-xs flex items-center justify-center">S</div>
+            <div>
+              <span class="block text-xs font-bold text-navy">S Seniv</span>
+              <span class="text-[10px] text-slate-400">via Google</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm relative">
+          <div class="flex text-amber text-sm gap-1 mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-slate-700 text-sm leading-relaxed mb-6">
+            "Driving from PEI to Pictou County during messy weather. The owner drove down to help 3 couples get rooms for the night. Amazing price, clean rooms, and excellent service!"
+          </p>
+          <div class="flex items-center gap-3 border-t border-slate-100 pt-4">
+            <div class="w-8 h-8 rounded-full bg-blue-100 text-navy font-bold text-xs flex items-center justify-center">J</div>
+            <div>
+              <span class="block text-xs font-bold text-navy">Janine M.</span>
+              <span class="text-[10px] text-slate-400">via TripAdvisor</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm relative">
+          <div class="flex text-amber text-sm gap-1 mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-slate-700 text-sm leading-relaxed mb-6">
+            "Great family lunch spot! Real mashed potatoes, incredible Corn Chowder stuffed with corn, potatoes, and bacon. Clean and bright inside!"
+          </p>
+          <div class="flex items-center gap-3 border-t border-slate-100 pt-4">
+            <div class="w-8 h-8 rounded-full bg-blue-100 text-navy font-bold text-xs flex items-center justify-center">C</div>
+            <div>
+              <span class="block text-xs font-bold text-navy">Cynthia V.</span>
+              <span class="text-[10px] text-slate-400">via Google</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm relative">
+          <div class="flex text-amber text-sm gap-1 mb-3">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="text-slate-700 text-sm leading-relaxed mb-6">
+            "Blown away with the food and coffee. Good service with a smile, great value, clean washrooms."
+          </p>
+          <div class="flex items-center gap-3 border-t border-slate-100 pt-4">
+            <div class="w-8 h-8 rounded-full bg-blue-100 text-navy font-bold text-xs flex items-center justify-center">S</div>
+            <div>
+              <span class="block text-xs font-bold text-navy">SailRoger02</span>
+              <span class="text-[10px] text-slate-400">via TripAdvisor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION & HOURS -->
+  <section id="location" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber">VISIT US</span>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-navy mt-2">Location & Operating Hours</h2>
+        <p class="text-slate-500 text-sm mt-2">Find us right on Main Street in Oxford, Nova Scotia — just off Exit 6 of the Trans-Canada Highway (Route 104).</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 items-start">
+        <!-- Hours Card -->
+        <div class="border border-slate-200 rounded-2xl p-6 bg-slate-50">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-blue-100 text-navy flex items-center justify-center">
+              <i class="fa-regular fa-clock"></i>
+            </div>
+            <h3 class="font-serif font-bold text-xl text-navy">Operating Hours</h3>
+          </div>
+
+          <div class="space-y-3 text-sm">
+            <div class="flex justify-between py-2 border-b border-slate-200 text-slate-400">
+              <span>Monday</span>
+              <span>Closed</span>
+            </div>
+            <div class="flex justify-between items-center py-2 border-b border-slate-200 bg-amber-light/50 px-2 rounded-lg font-medium text-navy">
+              <div class="flex items-center gap-2">
+                <span>Tuesday</span>
+                <span class="bg-amber text-navy text-[10px] font-bold px-2 py-0.5 rounded-full">Today</span>
+              </div>
+              <span>11:00 AM – 7:00 PM</span>
+            </div>
+            <div class="flex justify-between py-2 border-b border-slate-200 text-slate-700">
+              <span>Wednesday</span>
+              <span>11:00 AM – 7:00 PM</span>
+            </div>
+            <div class="flex justify-between py-2 border-b border-slate-200 text-slate-700">
+              <span>Thursday</span>
+              <span>11:00 AM – 7:00 PM</span>
+            </div>
+            <div class="flex justify-between py-2 border-b border-slate-200 text-slate-700">
+              <span>Friday</span>
+              <span>11:00 AM – 7:00 PM</span>
+            </div>
+            <div class="flex justify-between py-2 border-b border-slate-200 text-slate-700">
+              <span>Saturday</span>
+              <div class="text-right">
+                <span>8:00 AM – 7:00 PM</span>
+                <span class="block text-[11px] text-slate-400">Breakfast starting 8 AM</span>
+              </div>
+            </div>
+            <div class="flex justify-between py-2 text-slate-400">
+              <span>Sunday</span>
+              <span>Closed</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Find & Contact Card -->
+        <div class="border border-slate-200 rounded-2xl p-6 bg-slate-50">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-blue-100 text-navy flex items-center justify-center">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <h3 class="font-serif font-bold text-xl text-navy">Find & Contact Us</h3>
+          </div>
+
+          <div class="space-y-4 text-sm text-slate-600 mb-6">
+            <p class="flex items-start gap-3">
+              <i class="fa-solid fa-map-pin text-amber mt-1"></i>
+              <span>4670 Main St, Oxford, NS B0M 1P0<br><span class="text-xs text-slate-400">Exit 6 off Trans-Canada Hwy (Route 104)</span></span>
+            </p>
+            <p class="flex items-center gap-3">
+              <i class="fa-solid fa-phone text-amber"></i>
+              <a href="tel:9024472258" class="hover:text-navy font-semibold">(902) 447-2258</a>
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-3 mb-6">
+            <a href="tel:9024472258" class="bg-amber hover:bg-amber-hover text-navy font-bold px-4 py-2.5 rounded-lg text-sm flex items-center gap-2 transition">
+              <i class="fa-solid fa-phone"></i> Call to Book / Order
+            </a>
+            <a href="https://maps.google.com/?q=4670+Main+St,+Oxford,+NS+B0M+1P0" target="_blank" class="border border-blue-200 text-navy hover:bg-blue-50 font-semibold px-4 py-2.5 rounded-lg text-sm flex items-center gap-2 transition">
+              <i class="fa-solid fa-diamond-turn-right"></i> Get Directions
+            </a>
+          </div>
+
+          <!-- Map Embed Link -->
+          <div class="rounded-xl overflow-hidden border border-slate-200 h-44 bg-slate-200 relative">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2793.189569038234!2d-63.87627!3d45.73385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4b5f492b4a5d8b2d%3A0x6b1e6d42e6a6a1a!2s4670%20Main%20St%2C%20Oxford%2C%20NS%20B0M%201P0!5e0!3m2!1sen!2sca!4v1680000000000!5m2!1sen!2sca" 
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-dark text-slate-400 text-sm py-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-8 mb-8">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="http://the-parkview.com/images/LogoText.jpeg" alt="Logo" class="h-8 w-auto rounded">
+          <span class="font-serif font-bold text-lg text-white">The Parkview</span>
+        </div>
+        <p class="text-xs text-slate-400 leading-relaxed">
+          Comfort, local flavors & maritime hospitality in Oxford, Nova Scotia — the Blueberry Capital of Canada. Family-owned since 2013.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-serif font-bold text-white mb-3">Location & Contact</h4>
+        <p class="text-xs leading-relaxed">
+          4670 Main St, Oxford, NS B0M 1P0<br>
+          (Exit 6 off Hwy 104)<br>
+          <a href="tel:9024472258" class="text-amber hover:underline">(902) 447-2258</a>
+        </p>
+        <div class="flex gap-2 mt-4">
+          <a href="tel:9024472258" class="bg-amber text-navy font-bold text-xs px-3 py-1.5 rounded hover:bg-amber-hover transition">Call to Book / Order</a>
+          <a href="https://maps.google.com/?q=4670+Main+St,+Oxford,+NS+B0M+1P0" target="_blank" class="border border-slate-700 text-slate-300 text-xs px-3 py-1.5 rounded hover:border-slate-500 transition">Get Directions</a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-serif font-bold text-white mb-3">Accepted Payment</h4>
+        <p class="text-xs mb-3">Visa, MasterCard, American Express, Interac</p>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <span class="bg-slate-800 border border-slate-700 text-slate-300 px-2 py-1 rounded">Visa</span>
+          <span class="bg-slate-800 border border-slate-700 text-slate-300 px-2 py-1 rounded">MasterCard</span>
+          <span class="bg-slate-800 border border-slate-700 text-slate-300 px-2 py-1 rounded">Amex</span>
+          <span class="bg-slate-800 border border-slate-700 text-slate-300 px-2 py-1 rounded">Interac</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-2">
+      <p>© 2026 The Parkview Family Restaurant & Inn. All rights reserved.</p>
+      <p>Proudly Owned & Operated by Erin & Micheal Emmerson</p>
+    </div>
+  </footer>
+
+  <!-- ROOM CAROUSEL JS -->
+  <script>
+    const slides = [
+      {
+        img: "http://the-parkview.com/photos/doublebeds.jpg",
+        title: "Double Beds Room",
+        desc: "Two double beds with crisp white linens, ideal for families or traveling crews."
+      },
+      {
+        img: "http://the-parkview.com/photos/4qbedwstands.jpg",
+        title: "Queen Room & Nightstands",
+        desc: "Comfortable room layout featuring nightstands and traditional wood headboards."
+      },
+      {
+        img: "http://the-parkview.com/photos/tvdesksit.jpg",
+        title: "Sitting Area & Work Desk",
+        desc: "Flat-screen TV, comfortable sitting chair, and dedicated writing desk."
+      },
+      {
+        img: "http://the-parkview.com/photos/4tvmirror.jpg",
+        title: "Room Vanity & Storage",
+        desc: "Spacious dresser, full-length mirror, and TV setup for a restful stay."
+      }
+    ];
+
+    let currentSlide = 0;
+
+    function updateCarousel() {
+      const imgElement = document.getElementById('carousel-img');
+      
+      // Force DOM src and alt updates
+      imgElement.src = slides[currentSlide].img;
+      imgElement.alt = slides[currentSlide].title;
+      
+      document.getElementById('carousel-title').innerText = slides[currentSlide].title;
+      document.getElementById('carousel-desc').innerText = slides[currentSlide].desc;
+      document.getElementById('slide-counter').innerText = (currentSlide + 1) + ' / ' + slides.length;
+
+      const dots = document.getElementById('dots-container').children;
+      for (let i = 0; i < dots.length; i++) {
+        if (i === currentSlide) {
+          dots[i].className = "w-3 h-3 rounded-full bg-amber transition";
+        } else {
+          dots[i].className = "w-3 h-3 rounded-full bg-slate-600 transition";
+        }
+      }
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      updateCarousel();
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      updateCarousel();
+    }
+
+    function goToSlide(index) {
+      currentSlide = index;
+      updateCarousel();
+    }
+  </script>
+</body>
+</html>
